@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="intune-drift-sentry - Semantic policy diff, drift classification, and rollback plans">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#101a33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f8cff"/>
+      <stop offset="1" stop-color="#37e0c8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="url(#accent)"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="64" y="120" font-size="34" fill="#5f6b8a" letter-spacing="6">PROOF-CARRYING OPERATIONS SUITE</text>
+    <text x="64" y="196" font-size="74" font-weight="700" fill="#eaf0ff">intune-drift-sentry</text>
+    <text x="64" y="248" font-size="30" fill="#9fb0d6">Semantic policy diff, drift classification, and rollback plans</text>
+    <text x="64" y="292" font-size="22" fill="#5f6b8a">Anthony Harwelik  -  github.com/aharwelik  -  tuned for Claude Opus 4.8 and Codex</text>
+  </g>
+  <g transform="translate(1040,90)" fill="none" stroke="url(#accent)" stroke-width="4">
+    <circle cx="80" cy="80" r="70" opacity="0.35"/>
+    <path d="M44 84 l24 24 l46 -56" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+{
+  "label": "baseline (known good)",
+  "policies": [
+    {
+      "id": "p1", "name": "Defender Baseline", "type": "settingsCatalog",
+      "assignments": [{"target": "group:All-Workstations", "intent": "apply"}],
+      "settings": [
+        {"id": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring", "alias": "Allow Realtime Monitoring", "value": 1},
+        {"id": "device_vendor_msft_policy_config_defender_pua_protection", "alias": "PUA Protection", "value": 1}
+      ]
+    },
+    {
+      "id": "p2", "name": "BitLocker", "type": "settingsCatalog",
+      "assignments": [{"target": "group:Finance-PCs", "intent": "apply"}],
+      "settings": [
+        {"id": "./Device/Vendor/MSFT/BitLocker/RequireDeviceEncryption", "alias": "Require Device Encryption", "value": 1}
+      ]
+    },
+    {
+      "id": "p3", "name": "Corporate Wallpaper", "type": "deviceConfiguration",
+      "assignments": [{"target": "group:All-Workstations", "intent": "apply"}],
+      "settings": [
+        {"id": "device_vendor_msft_policy_config_desktop_wallpaper", "alias": "Desktop Wallpaper", "value": "corp.jpg"}
+      ]
+    },
+    {
+      "id": "p4", "name": "AppLocker Enforce", "type": "endpointSecurity",
+      "assignments": [{"target": "group:All-Workstations", "intent": "apply"}],
+      "settings": [
+        {"id": "device_vendor_msft_policy_config_applocker_enforce", "alias": "AppLocker Enforcement", "value": 1}
+      ]
+    }
+  ]
+}

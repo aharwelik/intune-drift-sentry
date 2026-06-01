@@ -1,0 +1,36 @@
+{
+  "label": "current (drifted)",
+  "policies": [
+    {
+      "id": "p1", "name": "Defender Baseline", "type": "settingsCatalog",
+      "assignments": [{"target": "group:All-Workstations", "intent": "apply"}],
+      "settings": [
+        {"id": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring", "alias": "Allow Realtime Monitoring", "value": 0}
+      ]
+    },
+    {
+      "id": "p2", "name": "BitLocker", "type": "settingsCatalog",
+      "assignments": [
+        {"target": "group:Finance-PCs", "intent": "apply"},
+        {"target": "allDevices", "intent": "apply"}
+      ],
+      "settings": [
+        {"id": "./Device/Vendor/MSFT/BitLocker/RequireDeviceEncryption", "alias": "Require Device Encryption", "value": 1}
+      ]
+    },
+    {
+      "id": "p3", "name": "Corporate Wallpaper", "type": "deviceConfiguration",
+      "assignments": [{"target": "group:All-Workstations", "intent": "apply"}],
+      "settings": [
+        {"id": "device_vendor_msft_policy_config_desktop_wallpaper", "alias": "Desktop Wallpaper", "value": "beach.jpg"}
+      ]
+    },
+    {
+      "id": "p5", "name": "New Telemetry", "type": "settingsCatalog",
+      "assignments": [{"target": "allDevices", "intent": "apply"}],
+      "settings": [
+        {"id": "device_vendor_msft_policy_config_system_allowtelemetry", "alias": "Allow Telemetry", "value": 1}
+      ]
+    }
+  ]
+}
